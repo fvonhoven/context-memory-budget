@@ -45,6 +45,9 @@ Files, in pipeline order:
 
 ## Results
 
+
+Model note: the numbers below were measured with claude-sonnet-4-5 and claude-haiku-4-5 (and gpt-4o-mini where shown) before Anthropic retired the 4.5 models on November 30, 2026. The code now defaults to claude-sonnet-5-5 and claude-haiku-5-5 at their current list prices, so a fresh `npm run measure` will produce different cost figures. These tables stay until it is re-run.
+
 Live, 2026-11-19. claude-sonnet-4-5 wrote the summaries, extracted the facts and answered every probe: 630 calls, recorded to `data/replay/measure.json`. The block below is `npm run measure` with no keys, replaying that recording; the live run printed the same tables. The conversation turns themselves are fixture text, so the `avg prompt tok` and `cost USD` columns use the approximate token counter, not API counts.
 
 ```

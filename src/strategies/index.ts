@@ -19,7 +19,7 @@ export type Wiring = { client?: ChatClient; model?: string; tokens?: Tokenizer }
 // the extractive summarizer and rule-based extractor run instead.
 export function strategyFactories(wiring: Wiring = {}): Record<StrategyName, StrategyFactory> {
   const tokens = wiring.tokens ?? countTokens;
-  const model = wiring.model ?? "claude-haiku-4-5";
+  const model = wiring.model ?? "claude-haiku-5-5";
   const summarize = wiring.client ? llmSummarizer(wiring.client, model) : extractiveSummarizer(tokens);
   const extract = wiring.client ? llmExtractor(wiring.client, model) : ruleBasedExtractor;
   return {

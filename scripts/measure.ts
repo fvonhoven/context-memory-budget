@@ -20,7 +20,7 @@ import { STRATEGY_NAMES, strategyFactories } from "../src/strategies/index.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const replayPath = join(root, "data", "replay", "measure.json");
-const model = process.env.MEASURE_MODEL ?? "claude-sonnet-4-5";
+const model = process.env.MEASURE_MODEL ?? "claude-sonnet-5-5";
 const budgets = (process.env.BUDGETS ?? "4096,16384").split(",").map((b) => Number(b.trim()));
 if (!PRICES[model]) throw new Error(`no price for ${model} in src/pricing.ts`);
 
